@@ -1,0 +1,9 @@
+# SuperCompCloud 2024 (7th SuperCompCloud), held with ISC 2024
+# source: https://sites.google.com/view/supercompcloud/archives/isc24-7th-supercompcloud-workshop (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited HPC and cloud integration and workflows | Nina Mujkanovic {Nina Mujkanovic Dblpchexagjg}
+@invited The Dawn supercomputer and the national AI Research Resource | Christopher Edsall {Christopher Edsall Dblpdbjxcfec}
+@talk Optimising OpenStack private cloud for numerical weather prediction in the European Weather Cloud at ECMWF | Stig Telfer
+@talk Disaggregated managed storage and secure storage | CJ Newburn {CJ Newburn Dblpfcxchai}
+@talk Geo-redundant multi-site HPC infrastructure | Mark Klein {Mark Klein Dblphexcbfi}

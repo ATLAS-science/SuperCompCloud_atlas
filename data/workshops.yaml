@@ -1,0 +1,23 @@
+# All SuperCompCloud workshops. Each was held together with a bigger conference (host): sc = SC (International Conference for High Performance Computing, Networking, Storage and Analysis), isc = ISC (ISC High Performance, the International Supercomputing Conference).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2019, dates: "November 2019", place: "Denver, Colorado, USA", web: "", program: "", checked: false, host: sc}   # 1st SuperCompCloud
+- {n: 2, year: 2020, dates: "June 2020", place: "online (ISC 2020, Frankfurt, Germany)", web: "", program: "", checked: false, host: isc}   # 2nd SuperCompCloud
+- {n: 3, year: 2020, dates: "November 11, 2020", place: "online (SC20, Atlanta, Georgia, USA)", web: "https://doi.org/10.1109/SuperCompCloud51944.2020", program: "supercompcloud2020b.txt", checked: true, host: sc}   # 3rd SuperCompCloud
+- {n: 4, year: 2021, dates: "June 2021", place: "online (ISC 2021, Frankfurt, Germany)", web: "https://doi.org/10.1007/978-3-030-90539-2", program: "supercompcloud2021.txt", checked: true, host: isc}   # 4th SuperCompCloud
+- {n: 5, year: 2021, dates: "November 2021", place: "St. Louis, Missouri, USA", web: "https://sc21.supercomputing.org/proceedings/workshops/workshop_sessions.html", program: "supercompcloud2021b.txt", checked: true, host: sc}   # 5th SuperCompCloud
+- {n: 6, year: 2022, dates: "November 2022", place: "Dallas, Texas, USA", web: "https://doi.org/10.1109/SuperCompCloud56703.2022", program: "supercompcloud2022.txt", checked: true, host: sc}   # 6th SuperCompCloud
+- {n: 7, year: 2024, dates: "May 16, 2024", place: "Hamburg, Germany", web: "https://sites.google.com/view/supercompcloud/archives/isc24-7th-supercompcloud-workshop", program: "supercompcloud2024.txt", checked: true, host: isc}   # 7th SuperCompCloud
+- {n: 8, year: 2024, dates: "November 2024", place: "Atlanta, Georgia, USA", web: "https://sc24.supercomputing.org/proceedings/workshops/workshop_sessions.html", program: "supercompcloud2024b.txt", checked: true, host: sc}   # 8th SuperCompCloud
+- {n: 9, year: 2025, dates: "June 2025", place: "Hamburg, Germany", web: "", program: "", checked: false, host: isc}   # 9th SuperCompCloud

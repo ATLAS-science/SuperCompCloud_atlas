@@ -1,0 +1,8 @@
+# SuperCompCloud 2024 (8th SuperCompCloud), held with SC 2024
+# source: https://sc24.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@talk The Africanus Radio Astronomy Ecosystem | Simon Perkins {Simon Perkins Dblpcixfcjb}
+@talk SLICES: A Scientific Large Scale Infrastructure for Computing and Communication Experimental Studies | Christian Perez {Christian Perez Dblpddhxaicj}
+@talk The Intersection of Sovereign AI and Cybersecurity: A National AI Supercomputing Research Resource Perspective | Sadaf R. Alam {Sadaf R. Alam Dblpgcxdhhd}
+@talk OpenCHAMI Cloud Design Goals | Alex Lovell-Troy {Alex Lovell-Troy Dblpeebxfjbi}

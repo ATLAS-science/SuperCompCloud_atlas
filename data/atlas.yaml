@@ -1,0 +1,21 @@
+# Settings of the SuperCompCloud atlas. Read by tools/build_atlas.py.
+id: supercompcloud
+short: "SuperCompCloud"
+name: "International Workshop on Interoperability of Supercomputing and Cloud Technologies"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/SuperCompCloud_atlas
+site: https://zebozebo702.github.io/SuperCompCloud_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at SuperCompCloud, the International Workshop on Interoperability of Supercomputing and Cloud Technologies:
+  a workshop on making supercomputers and cloud computing work together. It began in 2019 with SC and then met with ISC in the summer and with SC in the autumn (2020-2022, 2024, ISC 2025); in 2023 it met only as a BoF session.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the talks of SC 2019, ISC 2020 and ISC 2025 (no papers were published), and the session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

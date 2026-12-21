@@ -1,0 +1,10 @@
+# SuperCompCloud 2022 (6th SuperCompCloud), held with SC 2022
+# source: https://sc22.supercomputing.org (programme pages); dblp (conf/supercompcloud-ws) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@talk Federating HPC Providers with the EOSC Compute Platform | Enol Fernández {Enol Fernández Dblpbhxhjib}
+@talk Opportunities in Serverless Computing for the HPC World! | Devesh Tiwari {Devesh Tiwari Dblphgxjaid}
+Autoscaling of Containerized HPC Clusters in the Cloud | Nicolas Grenèche {Nicolas Grenèche Dblpbccxcjhc}; Christophe Cérin {Christophe Cérin Dblpajxbcbj}
+Assessing the Current State of AWS Spot Market Forecastability | Simon Caton {Simon Caton Dblpdfxbae}; Matt Baughman {Matt Baughman Dblpccaxjchd}; Christian Haas {Christian Haas Dblpcfdxggea}; Ryan Chard {Ryan Chard Dblpbcexcbcc}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Kyle Chard {Kyle Chard Dblpbaxgggb}
+Software Resource Disaggregation for HPC with Serverless Computing | Marcin Copik {Marcin Copik Dblpbihxchai}; Marcin Chrapek {Marcin Chrapek Dblpdfgxdhfa}; Alexandru Calotoiu {Alexandru Calotoiu Dblpbbhxgjic}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+A DPU Solution for Container Overlay Networks | Anton Njavro {Anton Njavro Dblpddexccjc}; Taylor Groves {Taylor Groves Dblpbdjxddde}; Nicholas Wright {Nicholas Wright Dblpbbhxfjjf}; James Tau {James Tau Dblpddexbjcg}; Richard West {Richard West Dblpwxrichardwest}
