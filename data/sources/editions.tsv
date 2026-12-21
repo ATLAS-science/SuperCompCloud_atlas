@@ -1,0 +1,11 @@
+# One row per edition of SuperCompCloud. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2019	1	sc	November 2019	Denver, Colorado, USA	
+2	2020	2	isc	June 2020	online (ISC 2020, Frankfurt, Germany)	
+3	2020	3	sc	November 11, 2020	online (SC20, Atlanta, Georgia, USA)	https://doi.org/10.1109/SuperCompCloud51944.2020
+4	2021	4	isc	June 2021	online (ISC 2021, Frankfurt, Germany)	https://doi.org/10.1007/978-3-030-90539-2
+5	2021	5	sc	November 2021	St. Louis, Missouri, USA	https://sc21.supercomputing.org/proceedings/workshops/workshop_sessions.html
+6	2022	6	sc	November 2022	Dallas, Texas, USA	https://doi.org/10.1109/SuperCompCloud56703.2022
+7	2024	7	isc	May 16, 2024	Hamburg, Germany	https://sites.google.com/view/supercompcloud/archives/isc24-7th-supercompcloud-workshop
+8	2024	8	sc	November 2024	Atlanta, Georgia, USA	https://sc24.supercomputing.org/proceedings/workshops/workshop_sessions.html
+9	2025	9	isc	June 2025	Hamburg, Germany	

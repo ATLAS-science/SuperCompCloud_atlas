@@ -1,0 +1,9 @@
+# SuperCompCloud 2021 (5th SuperCompCloud), held with SC 2021
+# source: https://sc21.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited Data Integrity in HPC/Cloud-based Artificial Intelligence Research | Beth Plale {Beth Plale Dblpfexgedh}
+@talk Towards Integrated Hardware/Software Ecosystems for the Edge-Cloud-HPC Continuum: the Transcontinuum Initiative | Gabriel Antoniu {Gabriel Antoniu Dblpaxgabrielantoniu}
+Case study of SARS-CoV-2 transmission risk assessment in indoor environments using cloud computing resources | Kumar Saurabh {Kumar Saurabh Dblphgxehd}; Santi Advani; Kendrick Tan {Kendrick Tan Dblpcjjxbhcg}; Masado Ishii {Masado Ishii Dblpcfcxegbc}; Boshun Gao {Boshun Gao Dblpchexajje}; Adarsh Krishnamurthy {Adarsh Krishnamurthy Dblphaxgdjc}; Hari Sundar {Hari Sundar Dblpabxjjf}; Baskar Ganapathysubramanian {Baskar Ganapathysubramanian Dblpjaxibda}
+Multi-tenancy Management and Zero Downtime Upgrades using Cray-HPE Shasta Supercomputers | Sadaf R. Alam {Sadaf R. Alam Dblpgcxdhhd}; Miguel Gila {Miguel Gila Dblpbegxcjfd}; Mark Klein {Mark Klein Dblphexcbfi}; Maxime Martinasso {Maxime Martinasso Dblpdcxehhe}
+Best Practices for HPC Applications on Public Cloud Platforms | Seetharami Seelam {Seetharami Seelam Dblpbjxbgce}
