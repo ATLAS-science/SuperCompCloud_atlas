@@ -1,30 +1,30 @@
-edition,year,kind,title,people,session,programme
-3,2020,paper,Archival Data Repository Services to Enable HPC and Cloud Workflows in a Federated Research e-Infrastructure,Sadaf R. Alam; Javier Bartolome; Sanzio Bassini; Michele Carpenè; Mirko Cestari; Frederic Combeau; Sergi Girona; Stefano Gorini; Giuseppe Fiameni; Björn Hagemeier; Thorsten Hater; Andreas Herten; Nikoleta Kiapidou; Wouter Klijn; Dorian Krause; Jacques-Charles Lafoucriere; Cerlane Leong; Thomas Leibovici; Thomas Lippert; Colin McMurtrie; Pavel Mezentsev; Anne Nahm; Boris Orth; Dirk Pleiter; Thomas C. Schulthess; Benedikt von St. Vieth; Debora Testi; Gilles Wiber,,supercompcloud2020b.txt
-3,2020,paper,FirecREST: a RESTful API to HPC systems,Felipe A. Cruz; Alejandro J. Dabin; Juan Pablo Dorsch; Eirini Koutsaniti; Nelson F. Lezcano; Maxime Martinasso; Dario Petrusic,,supercompcloud2020b.txt
-3,2020,paper,SELVEDAS: A Data and Compute as a Service Workflow Demonstrator targeting Supercomputing Ecosystems,Siew Hoon Leong; Hans-Christian Stadler; Mei-Chih Chang; Juan Pablo Dorsch; Tomas Aliaga; Alun W. Ashton,,supercompcloud2020b.txt
-3,2020,paper,Performance Characteristics of Virtualized GPUs for Deep Learning,Scott Michael; Scott Teige; Junjie Li; John Michael Lowe; George W. Turner; Robert Henschel,,supercompcloud2020b.txt
-3,2020,paper,Exosphere - Bringing The Cloud Closer,Julian L. Pistorius; Chris Martin; Sanjana Sudarshan; David S. LeBauer,,supercompcloud2020b.txt
-3,2020,paper,"The ""Geddes"" Composable Platform - An Evolution of Community Clusters for a Composable World",Preston M. Smith; Erik Gough; Alexander Younts; Brian Werts; Thomas J. Hacker; Norbert Neumeister; Jennifer Wisecaver,,supercompcloud2020b.txt
-3,2020,paper,Leveraging Hybrid Cloud HPC with Multitier Reactive Programming,Daniel Sokolowski; Jan-Patrick Lehr; Christian H. Bischof; Guido Salvaneschi,,supercompcloud2020b.txt
-4,2021,paper,Automation for Data-Driven Research with the NERSC Superfacility API,Deborah Bard; Mark R. Day; Bjoern Enders; Rebecca Hartman-Baker; John Riney; Cory Snavely; Gabor Torok,,supercompcloud2021.txt
-4,2021,paper,A Middleware Supporting Data Movement in Complex and Software-Defined Storage and Memory Architectures,Christopher Haine; Utz-Uwe Haus; Maxime Martinasso; Dirk Pleiter; François Tessier; Domokos Sarmany; Simon D. Smart; Tiago Quintino; Adrian Tate,,supercompcloud2021.txt
-5,2021,invited,Data Integrity in HPC/Cloud-based Artificial Intelligence Research,Beth Plale,,supercompcloud2021b.txt
-5,2021,talk,Towards Integrated Hardware/Software Ecosystems for the Edge-Cloud-HPC Continuum: the Transcontinuum Initiative,Gabriel Antoniu,,supercompcloud2021b.txt
-5,2021,paper,Case study of SARS-CoV-2 transmission risk assessment in indoor environments using cloud computing resources,Kumar Saurabh; Santi Advani; Kendrick Tan; Masado Ishii; Boshun Gao; Adarsh Krishnamurthy; Hari Sundar; Baskar Ganapathysubramanian,,supercompcloud2021b.txt
-5,2021,paper,Multi-tenancy Management and Zero Downtime Upgrades using Cray-HPE Shasta Supercomputers,Sadaf R. Alam; Miguel Gila; Mark Klein; Maxime Martinasso,,supercompcloud2021b.txt
-5,2021,paper,Best Practices for HPC Applications on Public Cloud Platforms,Seetharami Seelam,,supercompcloud2021b.txt
-6,2022,talk,Federating HPC Providers with the EOSC Compute Platform,Enol Fernández,,supercompcloud2022.txt
-6,2022,talk,Opportunities in Serverless Computing for the HPC World!,Devesh Tiwari,,supercompcloud2022.txt
-6,2022,paper,Autoscaling of Containerized HPC Clusters in the Cloud,Nicolas Grenèche; Christophe Cérin,,supercompcloud2022.txt
-6,2022,paper,Assessing the Current State of AWS Spot Market Forecastability,Simon Caton; Matt Baughman; Christian Haas; Ryan Chard; Ian T. Foster; Kyle Chard,,supercompcloud2022.txt
-6,2022,paper,Software Resource Disaggregation for HPC with Serverless Computing,Marcin Copik; Marcin Chrapek; Alexandru Calotoiu; Torsten Hoefler,,supercompcloud2022.txt
-6,2022,paper,A DPU Solution for Container Overlay Networks,Anton Njavro; Taylor Groves; Nicholas Wright; James Tau; Richard West,,supercompcloud2022.txt
-7,2024,invited,HPC and cloud integration and workflows,Nina Mujkanovic,,supercompcloud2024.txt
-7,2024,invited,The Dawn supercomputer and the national AI Research Resource,Christopher Edsall,,supercompcloud2024.txt
-7,2024,talk,Optimising OpenStack private cloud for numerical weather prediction in the European Weather Cloud at ECMWF,Stig Telfer,,supercompcloud2024.txt
-7,2024,talk,Disaggregated managed storage and secure storage,CJ Newburn,,supercompcloud2024.txt
-7,2024,talk,Geo-redundant multi-site HPC infrastructure,Mark Klein,,supercompcloud2024.txt
-8,2024,talk,The Africanus Radio Astronomy Ecosystem,Simon Perkins,,supercompcloud2024b.txt
-8,2024,talk,SLICES: A Scientific Large Scale Infrastructure for Computing and Communication Experimental Studies,Christian Perez,,supercompcloud2024b.txt
-8,2024,talk,The Intersection of Sovereign AI and Cybersecurity: A National AI Supercomputing Research Resource Perspective,Sadaf R. Alam,,supercompcloud2024b.txt
-8,2024,talk,OpenCHAMI Cloud Design Goals,Alex Lovell-Troy,,supercompcloud2024b.txt
+edition,year,kind,title,people,session,track,programme
+3,2020,paper,Archival Data Repository Services to Enable HPC and Cloud Workflows in a Federated Research e-Infrastructure,Sadaf R. Alam; Javier Bartolome; Sanzio Bassini; Michele Carpenè; Mirko Cestari; Frederic Combeau; Sergi Girona; Stefano Gorini; Giuseppe Fiameni; Björn Hagemeier; Thorsten Hater; Andreas Herten; Nikoleta Kiapidou; Wouter Klijn; Dorian Krause; Jacques-Charles Lafoucriere; Cerlane Leong; Thomas Leibovici; Thomas Lippert; Colin McMurtrie; Pavel Mezentsev; Anne Nahm; Boris Orth; Dirk Pleiter; Thomas C. Schulthess; Benedikt von St. Vieth; Debora Testi; Gilles Wiber,,,supercompcloud2020b.txt
+3,2020,paper,FirecREST: a RESTful API to HPC systems,Felipe A. Cruz; Alejandro J. Dabin; Juan Pablo Dorsch; Eirini Koutsaniti; Nelson F. Lezcano; Maxime Martinasso; Dario Petrusic,,,supercompcloud2020b.txt
+3,2020,paper,SELVEDAS: A Data and Compute as a Service Workflow Demonstrator targeting Supercomputing Ecosystems,Siew Hoon Leong; Hans-Christian Stadler; Mei-Chih Chang; Juan Pablo Dorsch; Tomas Aliaga; Alun W. Ashton,,,supercompcloud2020b.txt
+3,2020,paper,Performance Characteristics of Virtualized GPUs for Deep Learning,Scott Michael; Scott Teige; Junjie Li; John Michael Lowe; George W. Turner; Robert Henschel,,,supercompcloud2020b.txt
+3,2020,paper,Exosphere - Bringing The Cloud Closer,Julian L. Pistorius; Chris Martin; Sanjana Sudarshan; David S. LeBauer,,,supercompcloud2020b.txt
+3,2020,paper,"The ""Geddes"" Composable Platform - An Evolution of Community Clusters for a Composable World",Preston M. Smith; Erik Gough; Alexander Younts; Brian Werts; Thomas J. Hacker; Norbert Neumeister; Jennifer Wisecaver,,,supercompcloud2020b.txt
+3,2020,paper,Leveraging Hybrid Cloud HPC with Multitier Reactive Programming,Daniel Sokolowski; Jan-Patrick Lehr; Christian H. Bischof; Guido Salvaneschi,,,supercompcloud2020b.txt
+4,2021,paper,Automation for Data-Driven Research with the NERSC Superfacility API,Deborah Bard; Mark R. Day; Bjoern Enders; Rebecca Hartman-Baker; John Riney; Cory Snavely; Gabor Torok,,,supercompcloud2021.txt
+4,2021,paper,A Middleware Supporting Data Movement in Complex and Software-Defined Storage and Memory Architectures,Christopher Haine; Utz-Uwe Haus; Maxime Martinasso; Dirk Pleiter; François Tessier; Domokos Sarmany; Simon D. Smart; Tiago Quintino; Adrian Tate,,,supercompcloud2021.txt
+5,2021,invited,Data Integrity in HPC/Cloud-based Artificial Intelligence Research,Beth Plale,,,supercompcloud2021b.txt
+5,2021,talk,Towards Integrated Hardware/Software Ecosystems for the Edge-Cloud-HPC Continuum: the Transcontinuum Initiative,Gabriel Antoniu,,,supercompcloud2021b.txt
+5,2021,paper,Case study of SARS-CoV-2 transmission risk assessment in indoor environments using cloud computing resources,Kumar Saurabh; Santi Advani; Kendrick Tan; Masado Ishii; Boshun Gao; Adarsh Krishnamurthy; Hari Sundar; Baskar Ganapathysubramanian,,,supercompcloud2021b.txt
+5,2021,paper,Multi-tenancy Management and Zero Downtime Upgrades using Cray-HPE Shasta Supercomputers,Sadaf R. Alam; Miguel Gila; Mark Klein; Maxime Martinasso,,,supercompcloud2021b.txt
+5,2021,paper,Best Practices for HPC Applications on Public Cloud Platforms,Seetharami Seelam,,,supercompcloud2021b.txt
+6,2022,talk,Federating HPC Providers with the EOSC Compute Platform,Enol Fernández,,,supercompcloud2022.txt
+6,2022,talk,Opportunities in Serverless Computing for the HPC World!,Devesh Tiwari,,,supercompcloud2022.txt
+6,2022,paper,Autoscaling of Containerized HPC Clusters in the Cloud,Nicolas Grenèche; Christophe Cérin,,,supercompcloud2022.txt
+6,2022,paper,Assessing the Current State of AWS Spot Market Forecastability,Simon Caton; Matt Baughman; Christian Haas; Ryan Chard; Ian T. Foster; Kyle Chard,,,supercompcloud2022.txt
+6,2022,paper,Software Resource Disaggregation for HPC with Serverless Computing,Marcin Copik; Marcin Chrapek; Alexandru Calotoiu; Torsten Hoefler,,,supercompcloud2022.txt
+6,2022,paper,A DPU Solution for Container Overlay Networks,Anton Njavro; Taylor Groves; Nicholas Wright; James Tau; Richard West,,,supercompcloud2022.txt
+7,2024,invited,HPC and cloud integration and workflows,Nina Mujkanovic,,,supercompcloud2024.txt
+7,2024,invited,The Dawn supercomputer and the national AI Research Resource,Christopher Edsall,,,supercompcloud2024.txt
+7,2024,talk,Optimising OpenStack private cloud for numerical weather prediction in the European Weather Cloud at ECMWF,Stig Telfer,,,supercompcloud2024.txt
+7,2024,talk,Disaggregated managed storage and secure storage,CJ Newburn,,,supercompcloud2024.txt
+7,2024,talk,Geo-redundant multi-site HPC infrastructure,Mark Klein,,,supercompcloud2024.txt
+8,2024,talk,The Africanus Radio Astronomy Ecosystem,Simon Perkins,,,supercompcloud2024b.txt
+8,2024,talk,SLICES: A Scientific Large Scale Infrastructure for Computing and Communication Experimental Studies,Christian Perez,,,supercompcloud2024b.txt
+8,2024,talk,The Intersection of Sovereign AI and Cybersecurity: A National AI Supercomputing Research Resource Perspective,Sadaf R. Alam,,,supercompcloud2024b.txt
+8,2024,talk,OpenCHAMI Cloud Design Goals,Alex Lovell-Troy,,,supercompcloud2024b.txt
