@@ -1,6 +1,6 @@
 # SuperCompCloud Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SuperCompCloud_atlas/**
+**Open the atlas: https://atlas-science.github.io/SuperCompCloud_atlas/**
 
 A map of the people of **SuperCompCloud, the International Workshop on Interoperability of Supercomputing and Cloud Technologies**: a workshop on making supercomputers and cloud computing work together.
 

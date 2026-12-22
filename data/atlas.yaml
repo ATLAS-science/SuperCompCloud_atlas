@@ -3,8 +3,8 @@ id: supercompcloud
 short: "SuperCompCloud"
 name: "International Workshop on Interoperability of Supercomputing and Cloud Technologies"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SuperCompCloud_atlas
-site: https://zebozebo702.github.io/SuperCompCloud_atlas/
+repo: https://github.com/ATLAS-science/SuperCompCloud_atlas
+site: https://atlas-science.github.io/SuperCompCloud_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at SuperCompCloud, the International Workshop on Interoperability of Supercomputing and Cloud Technologies:
   a workshop on making supercomputers and cloud computing work together. It began in 2019 with SC and then met with ISC in the summer and with SC in the autumn (2020-2022, 2024, ISC 2025); in 2023 it met only as a BoF session.
